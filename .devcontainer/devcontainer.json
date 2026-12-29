@@ -1,0 +1,9 @@
+{
+  "name": "lara-website",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "features": {
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  },
+  "postCreateCommand": "npm ci",
+  "forwardPorts": [5173]
+}
